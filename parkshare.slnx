@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="parkshare/parkshare.csproj" />
+  <Project Path="OtoparkKutuphanesi/OtoparkKutuphanesi.csproj" Id="1c372128-67c9-4b28-a535-999a4109a74d" />
+</Solution>
